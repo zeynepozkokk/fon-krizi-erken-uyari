@@ -1,0 +1,5 @@
+Temerrut orani: 13.1%
+AUC: 0.727
+Gini: 0.454
+KS: 0.348
+Ortalama skor: 607
